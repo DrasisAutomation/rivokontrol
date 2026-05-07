@@ -1,0 +1,254 @@
+{
+    "products": {
+        "ri-12w-wireless": {
+            "id": "ri-12w-wireless",
+            "category": "wireless",
+            "title": "RI-12W CC Zigbee LED Driver",
+            "desc": "Compact and efficient Zigbee LED driver designed for smart lighting applications requiring stable wireless connectivity, smooth dimming, and energy-efficient operation.",
+            "img": "3.png",
+            "features": [
+                "Zigbee 3.0 Wireless Protocol",
+                "Tuya Smart App Compatible",
+                "Smart Life App Support",
+                "Flicker-Free Dimming",
+                "Low Stroboscopic Effect",
+                "Surge Protection",
+                "Smart Automation Ready",
+                "Energy Efficient Design"
+            ],
+            "specs": {
+                "Model": "RI-12W CC",
+                "Driver Type": "Wireless Zigbee LED Driver",
+                "Wattage": "12W",
+                "Input Voltage": "100-265V",
+                "Output Current": "300mA / 280mA / 260mA / 240mA",
+                "Power Factor": "0.98",
+                "Surge Protection": "2.5kV",
+                "Product Size": "95×35×24 mm",
+                "Dimming": "Zigbee Smart Dimming",
+                "Application": "Smart Lighting Systems"
+            },
+            "apps": [
+                "Smart Homes", "Ceiling Lights", "Cove Lighting", 
+                "Decorative Lighting", "Retail Lighting", "Residential Automation"
+            ]
+        },
+        "ri-24w-wireless": {
+            "id": "ri-24w-wireless",
+            "category": "wireless",
+            "title": "RI-24W CC Zigbee LED Driver",
+            "desc": "High-performance smart LED driver developed for wireless lighting systems with stable Zigbee connectivity and intelligent dimming control.",
+            "img": "4.png",
+            "features": [
+                "Zigbee 3.0 Connectivity",
+                "Tuya Smart Integration",
+                "Wireless Dimming Control",
+                "Smart Scene Management",
+                "Low Flicker Technology",
+                "Surge Protection",
+                "Stable LED Output"
+            ],
+            "specs": {
+                "Model": "RI-24W CC",
+                "Driver Type": "Wireless Zigbee LED Driver",
+                "Wattage": "24W",
+                "Input Voltage": "100-265V",
+                "Output Current": "600mA / 550mA / 500mA / 450mA",
+                "Power Factor": "0.98",
+                "Surge Protection": "2.5kV",
+                "Product Size": "114×40×28 mm",
+                "Dimming": "Wireless Smart Dimming",
+                "Application": "Smart Lighting Systems"
+            },
+            "apps": [
+                "Smart Commercial Lighting", "Hospitality Lighting", 
+                "Architectural Lighting", "Retail Lighting", "Smart Residential Projects"
+            ]
+        },
+        "ri-36w-wireless": {
+            "id": "ri-36w-wireless",
+            "category": "wireless",
+            "title": "RI-36W CC Zigbee LED Driver",
+            "desc": "Professional-grade Zigbee LED driver offering higher output capacity for advanced smart lighting installations and intelligent wireless lighting control.",
+            "img": "5.png",
+            "features": [
+                "Zigbee 3.0 Smart Control",
+                "Wireless Dimming",
+                "Stable Power Regulation",
+                "Smart App Integration",
+                "Flicker-Free Illumination",
+                "Surge Protection",
+                "Reliable LED Performance"
+            ],
+            "specs": {
+                "Model": "RI-36W CC",
+                "Driver Type": "Wireless Zigbee LED Driver",
+                "Wattage": "36W",
+                "Input Voltage": "100-265V",
+                "Output Current": "900mA / 850mA / 800mA / 750mA",
+                "Power Factor": "0.98",
+                "Surge Protection": "2.5kV",
+                "Product Size": "134×35×25 mm",
+                "Dimming": "Zigbee Wireless Dimming",
+                "Application": "Smart Lighting Systems"
+            },
+            "apps": [
+                "Commercial Lighting", "Smart Building Projects", 
+                "Industrial Lighting", "Tunable White Systems", "Architectural Installations"
+            ]
+        },
+        "ri-240w-cv-wireless": {
+            "id": "ri-240w-cv-wireless",
+            "category": "wireless",
+            "title": "RI 240W10A CV Dimming Driver",
+            "desc": "High-power constant voltage dimming driver designed for advanced LED strip lighting and architectural smart lighting applications.",
+            "img": "6.png",
+            "features": [
+                "Tuya Smart Compatible",
+                "Wireless Smart Dimming",
+                "High Power Output",
+                "Stable Constant Voltage Design",
+                "Smart Lighting Integration",
+                "Professional LED Control"
+            ],
+            "specs": {
+                "Model": "RI 240W10A CV",
+                "Driver Type": "Wireless CV Dimming Driver",
+                "Wattage": "240W",
+                "Input Voltage": "DC 12-24V",
+                "Output Voltage": "12-24V 10A",
+                "Product Size": "125×39×22.5 mm",
+                "Dimming": "Wireless Smart Dimming",
+                "Application": "LED Strip & Architectural Lighting"
+            },
+            "apps": [
+                "LED Strip Lighting", "Architectural Lighting", 
+                "Smart Interior Projects", "Commercial Decorative Lighting", "Smart Building Integration"
+            ]
+        },
+        "ri-12w-wired": {
+            "id": "ri-12w-wired",
+            "category": "wired",
+            "title": "RI-12W CC DALI DT8 LED Driver",
+            "desc": "Compact DALI DT8 LED driver with professional dimming performance and reliable wired lighting control for commercial lighting applications.",
+            "img": "7.png",
+            "features": [
+                "DALI DT8 Compatible",
+                "NFC Programmable",
+                "Flicker-Free Dimming",
+                "Low Stroboscopic Effect",
+                "Surge Protection",
+                "Smart Building Ready",
+                "Reliable Power Regulation"
+            ],
+            "specs": {
+                "Model": "RI-12W CC",
+                "Driver Type": "Wired DALI DT8 LED Driver",
+                "Wattage": "12W",
+                "Input Voltage": "100-265V",
+                "Output Current": "300mA / 280mA / 260mA / 240mA",
+                "Power Factor": "0.98",
+                "Surge Protection": "2.5kV",
+                "Product Size": "95×35×24 mm",
+                "Dimming": "DALI DT8",
+                "Application": "Professional Lighting Systems"
+            },
+            "apps": [
+                "Office Lighting", "Retail Lighting", 
+                "Smart Commercial Buildings", "Hospitality Projects", "Professional Lighting Control"
+            ]
+        },
+        "ri-24w-wired": {
+            "id": "ri-24w-wired",
+            "category": "wired",
+            "title": "RI-24W CC DALI DT8 LED Driver",
+            "desc": "Advanced wired DALI LED driver engineered for professional lighting installations requiring stable dimming and intelligent building integration.",
+            "img": "8.png",
+            "features": [
+                "DALI DT8 Support",
+                "NFC Configuration",
+                "Professional Dimming",
+                "Flicker-Free Performance",
+                "High Efficiency",
+                "Surge Protection",
+                "Building Automation Ready"
+            ],
+            "specs": {
+                "Model": "RI-24W CC",
+                "Driver Type": "Wired DALI DT8 LED Driver",
+                "Wattage": "24W",
+                "Input Voltage": "100-265V",
+                "Output Current": "600mA / 550mA / 500mA / 450mA",
+                "Power Factor": "0.98",
+                "Surge Protection": "2.5kV",
+                "Product Size": "114×40×28 mm",
+                "Dimming": "DALI DT8",
+                "Application": "Smart Building Lighting"
+            },
+            "apps": [
+                "Commercial Buildings", "Architectural Lighting", 
+                "Retail Stores", "Hotel Lighting", "Smart Offices"
+            ]
+        },
+        "ri-36w-wired": {
+            "id": "ri-36w-wired",
+            "category": "wired",
+            "title": "RI-36W CC DALI DT8 LED Driver",
+            "desc": "High-capacity DALI DT8 LED driver designed for demanding professional lighting environments requiring advanced dimming and automation compatibility.",
+            "img": "9.png",
+            "features": [
+                "DALI DT8 Technology",
+                "NFC Programming Support",
+                "Smooth Deep Dimming",
+                "Stable LED Output",
+                "Smart Building Integration",
+                "Professional Lighting Control"
+            ],
+            "specs": {
+                "Model": "RI-36W CC",
+                "Driver Type": "Wired DALI DT8 LED Driver",
+                "Wattage": "36W",
+                "Input Voltage": "100-265V",
+                "Output Current": "900mA / 850mA / 800mA / 750mA",
+                "Power Factor": "0.98",
+                "Surge Protection": "2.5kV",
+                "Product Size": "134×35×25 mm",
+                "Dimming": "DALI DT8",
+                "Application": "Professional Automation Systems"
+            },
+            "apps": [
+                "Commercial Buildings", "Smart Infrastructure", 
+                "Hospitality Lighting", "Industrial Projects", "Architectural Installations"
+            ]
+        },
+        "ri-240w-cv-wired": {
+            "id": "ri-240w-cv-wired",
+            "category": "wired",
+            "title": "RI 240W10A CV DT8 Dimming Driver",
+            "desc": "Professional high-power DT8 dimming driver designed for LED strip systems and advanced architectural lighting installations.",
+            "img": "10.png",
+            "features": [
+                "DALI DT8 Compatible",
+                "Constant Voltage Output",
+                "Professional Dimming Control",
+                "Stable LED Performance",
+                "Smart Building Integration",
+                "High Output Capacity"
+            ],
+            "specs": {
+                "Model": "RI 240W10A CV",
+                "Driver Type": "Wired DT8 CV Dimming Driver",
+                "Wattage": "240W",
+                "Input Voltage": "DC 12-24V",
+                "Output Voltage": "12-24V 10A",
+                "Product Size": "125×39×22.5 mm",
+                "Dimming": "DALI DT8",
+                "Application": "LED Strip & Architectural Lighting"
+            },
+            "apps": [
+                "Architectural Lighting", "LED Strip Systems", 
+                "Smart Building Lighting", "Commercial Decorative Lighting", "Professional Interior Lighting"
+            ]
+        }
+    }
+}

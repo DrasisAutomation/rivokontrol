@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Rivokontrol</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="2.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo"><img src="2.png" alt="Rivokontrol"></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link" onclick="this.parentNode.classList.toggle('active'); return false;">Products <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="wireless.html">Wireless Zigbee</a></li>
+                        <li><a href="wired.html">Wired DALI</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link" onclick="this.parentNode.classList.toggle('active'); return false;">Resources <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="technologies.html">Technologies</a></li>
+                        <li><a href="applications.html">Applications</a></li>
+
+                    </ul>
+                </li>
+                <li><a href="contact.html" class="nav-link btn-header">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">About Rivokontrol</h1>
+            <p class="page-subtitle">Pioneering the future of intelligent lighting control with forward-thinking electronic design and robust engineering.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid-2" style="align-items: center; margin-bottom: 5rem;">
+                <div>
+                    <h2 class="section-title" style="font-size: 2.25rem; margin-bottom: 1.5rem;">Who We Are</h2>
+                    <p style="margin-bottom: 1.5rem; font-size: 1.1rem; color: var(--text-secondary); line-height: 1.8;">Rivokontrol is a specialist brand focused exclusively on the design, development, and supply of advanced LED driver solutions for modern lighting environments. Founded by industry veterans with deep expertise in power electronics and IoT protocols, we bridge the gap between traditional luminaire manufacturing and modern smart home/building automation.</p>
+                    <p style="margin-bottom: 1.5rem; font-size: 1.1rem; color: var(--text-secondary); line-height: 1.8;">Our product portfolio is strictly focused on intelligent control technologies, encompassing both <strong>Wireless Zigbee LED Drivers</strong> and <strong>Wired DALI DT8 LED Drivers</strong>. We build products designed to support the demanding requirements of smart homes, high-end commercial buildings, luxury hotels, retail spaces, and heavy industrial lighting systems.</p>
+                </div>
+                <div class="card" style="padding: 3rem; background: var(--bg-secondary); border: none; text-align: center;">
+                    <i class="fas fa-bullseye" style="font-size: 4rem; color: var(--accent-primary); margin-bottom: 2rem;"></i>
+                    <h3 style="font-size: 1.75rem; margin-bottom: 1rem;">Our Mission</h3>
+                    <p style="color: var(--text-secondary); font-size: 1.1rem;">To empower lighting manufacturers and integrators with the most reliable, energy-efficient, and easily integratable LED drivers in the market, accelerating the global transition to fully automated, sustainable lighting infrastructures.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 class="section-title">The Rivokontrol Standard</h2>
+                <p class="section-subtitle">What sets our products apart in a crowded marketplace.</p>
+            </div>
+
+            <div class="grid-4">
+                <div class="card" style="padding: 2.5rem;">
+                    <div style="width: 60px; height: 60px; border-radius: 50%; background: var(--accent-light); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                        <i class="fas fa-network-wired" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
+                    </div>
+                    <h3 style="margin-bottom: 1rem; font-size: 1.35rem;">Universal Compatibility</h3>
+                    <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6;">Our drivers are rigorously tested to ensure seamless pairing with Zigbee 3.0 gateways, Tuya platforms, and standardized DALI-2 systems.</p>
+                </div>
+                <div class="card" style="padding: 2.5rem;">
+                    <div style="width: 60px; height: 60px; border-radius: 50%; background: var(--accent-light); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                        <i class="fas fa-eye-slash" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
+                    </div>
+                    <h3 style="margin-bottom: 1rem; font-size: 1.35rem;">Visual Comfort</h3>
+                    <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6;">We engineer our output stages for absolute zero flicker, deep dimming down to 0.1%, and smooth transition curves that feel natural.</p>
+                </div>
+                <div class="card" style="padding: 2.5rem;">
+                    <div style="width: 60px; height: 60px; border-radius: 50%; background: var(--accent-light); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                        <i class="fas fa-microchip" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
+                    </div>
+                    <h3 style="margin-bottom: 1rem; font-size: 1.35rem;">Robust Hardware</h3>
+                    <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6;">Featuring high-grade capacitors, advanced thermal dissipation, and built-in surge and overload protections for decades of reliability.</p>
+                </div>
+                <div class="card" style="padding: 2.5rem;">
+                    <div style="width: 60px; height: 60px; border-radius: 50%; background: var(--accent-light); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                        <i class="fas fa-leaf" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
+                    </div>
+                    <h3 style="margin-bottom: 1rem; font-size: 1.35rem;">Eco-Conscious</h3>
+                    <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6;">High power factor designs ensure maximum energy utilization, reducing operational costs and supporting green building certifications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="grid-2" style="align-items: center;">
+                <div>
+                    <img src="1.png" alt="Rivokontrol Global" style="max-width: 100%; opacity: 0.8;">
+                </div>
+                <div>
+                    <h2 class="section-title" style="font-size: 2.25rem; margin-bottom: 1.5rem;">Global Engineering, Local Support</h2>
+                    <p style="margin-bottom: 1.5rem; font-size: 1.1rem; color: var(--text-secondary); line-height: 1.8;">While our R&D pushes the boundaries of global IoT standards, we understand that lighting projects happen locally. Rivokontrol provides comprehensive technical support, system design assistance, and rapid logistics to ensure your projects are delivered on time and function flawlessly.</p>
+                    <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">Contact Our Team</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="grid-4" style="gap: 4rem;">
+                <div style="grid-column: span 2;">
+                    <a href="index.html" class="footer-logo"><img src="2.png" alt="Rivokontrol"></a>
+                    <p class="footer-about" style="max-width: 400px; margin-top: 1rem;">Rivokontrol delivers advanced LED driver solutions designed for intelligent lighting systems with reliable performance, energy efficiency, and smart control integration.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Products</h4>
+                    <div class="footer-links">
+                        <a href="wireless.html" class="footer-link">Wireless Drivers</a>
+                        <a href="wired.html" class="footer-link">Wired Drivers</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Company</h4>
+                    <div class="footer-links">
+                        <a href="about.html" class="footer-link">About Us</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Rivokontrol. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lighting Applications | Rivokontrol</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="2.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo"><img src="2.png" alt="Rivokontrol"></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link" onclick="this.parentNode.classList.toggle('active'); return false;">Products <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="wireless.html">Wireless Zigbee</a></li>
+                        <li><a href="wired.html">Wired DALI</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link active" onclick="this.parentNode.classList.toggle('active'); return false;">Resources <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="technologies.html">Technologies</a></li>
+                        <li><a href="applications.html" class="active">Applications</a></li>
+
+                    </ul>
+                </li>
+                <li><a href="contact.html" class="nav-link btn-header">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Lighting Applications</h1>
+            <p class="page-subtitle">Versatile LED driver solutions meticulously engineered for the unique demands of diverse professional environments.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto 4rem; text-align: center;">
+                <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8;">Different environments have vastly different lighting requirements. A retail space requires high color rendering and punchy accents, while an office demands uniform, glare-free illumination with tunable white capabilities to support circadian rhythms. Rivokontrol provides application-specific driver solutions to ensure optimal performance in every setting.</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="card app-card" style="text-align: left; padding: 3rem;">
+                    <i class="fas fa-home app-icon"></i>
+                    <h3 class="app-title">Smart Residential Homes</h3>
+                    <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">Modern luxury homes require lighting that adapts to the homeowner's lifestyle. Our Zigbee wireless drivers allow for the creation of intricate lighting scenes—from "Movie Time" to "Dinner Party"—without complex rewiring. They offer ultra-smooth dimming down to 1% to ensure the perfect mood is set.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Deep, smooth dimming for mood creation</li>
+                        <li><i class="fas fa-check"></i> Voice control integration (Alexa, Google)</li>
+                        <li><i class="fas fa-check"></i> Easy retrofit into existing wiring</li>
+                    </ul>
+                </div>
+                
+                <div class="card app-card" style="text-align: left; padding: 3rem;">
+                    <i class="fas fa-hotel app-icon"></i>
+                    <h3 class="app-title">Hospitality & Hotels</h3>
+                    <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">In the hospitality industry, ambiance is everything. Our drivers manage the complex interplay of ambient, task, and accent lighting in hotel lobbies, restaurants, and guest rooms. DALI systems allow centralized control to ensure public spaces are brilliantly lit during the day and warmly dimmed at night.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Scene-based automation for time-of-day</li>
+                        <li><i class="fas fa-check"></i> Centralized management via DALI</li>
+                        <li><i class="fas fa-check"></i> Absolute zero flicker for premium feel</li>
+                    </ul>
+                </div>
+                
+                <div class="card app-card" style="text-align: left; padding: 3rem;">
+                    <i class="fas fa-building app-icon"></i>
+                    <h3 class="app-title">Commercial Offices</h3>
+                    <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">Office lighting must prioritize worker productivity and well-being. Our DALI DT8 drivers support Human Centric Lighting (HCL), allowing color temperatures to shift from cool white in the morning to warm white in the afternoon, aligning with natural circadian rhythms while meeting strict energy codes.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Tunable White (DT8) for circadian rhythms</li>
+                        <li><i class="fas fa-check"></i> Daylight harvesting sensor integration</li>
+                        <li><i class="fas fa-check"></i> Glare-free constant current delivery</li>
+                    </ul>
+                </div>
+                
+                <div class="card app-card" style="text-align: left; padding: 3rem;">
+                    <i class="fas fa-shopping-bag app-icon"></i>
+                    <h3 class="app-title">Retail & Showrooms</h3>
+                    <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">Retail lighting must make products look their absolute best. This requires high CRI light engines driven by extremely stable power sources. Rivokontrol drivers provide the precise current regulation necessary to prevent color shifting and ensure that merchandise is illuminated exactly as the designer intended.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Precision current output prevents color shift</li>
+                        <li><i class="fas fa-check"></i> Support for high-power track lighting</li>
+                        <li><i class="fas fa-check"></i> Dynamic spotlight control</li>
+                    </ul>
+                </div>
+                
+                <div class="card app-card" style="text-align: left; padding: 3rem;">
+                    <i class="fas fa-industry app-icon"></i>
+                    <h3 class="app-title">Industrial Facilities</h3>
+                    <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">Factories and warehouses operate in harsh environments. Our industrial-grade drivers are built with enhanced thermal management, higher surge protection ratings (up to 4kV or 6kV), and ruggedized components to ensure uninterrupted operation 24/7, minimizing costly downtime.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> High surge and transient protection</li>
+                        <li><i class="fas fa-check"></i> Extended operating temperature ranges</li>
+                        <li><i class="fas fa-check"></i> Long-life capacitors for 24/7 operation</li>
+                    </ul>
+                </div>
+                
+                <div class="card app-card" style="text-align: left; padding: 3rem;">
+                    <i class="fas fa-archway app-icon"></i>
+                    <h3 class="app-title">Architectural Lighting</h3>
+                    <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">Highlighting building facades, monuments, and bridges requires complex DMX or DALI systems. Our constant voltage (CV) drivers are perfect for massive LED strip installations, providing smooth, synchronized color mixing and dimming across vast architectural canvases without voltage drop issues.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> High-power Constant Voltage (CV) options</li>
+                        <li><i class="fas fa-check"></i> Synchronized multi-channel dimming</li>
+                        <li><i class="fas fa-check"></i> Outdoor-ready potting options available</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="grid-4" style="gap: 4rem;">
+                <div style="grid-column: span 2;">
+                    <a href="index.html" class="footer-logo"><img src="2.png" alt="Rivokontrol"></a>
+                    <p class="footer-about" style="max-width: 400px; margin-top: 1rem;">Rivokontrol delivers advanced LED driver solutions designed for intelligent lighting systems with reliable performance, energy efficiency, and smart control integration.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Products</h4>
+                    <div class="footer-links">
+                        <a href="wireless.html" class="footer-link">Wireless Drivers</a>
+                        <a href="wired.html" class="footer-link">Wired Drivers</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Company</h4>
+                    <div class="footer-links">
+                        <a href="about.html" class="footer-link">About Us</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Rivokontrol. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

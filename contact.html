@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Rivokontrol</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="2.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo"><img src="2.png" alt="Rivokontrol"></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link" onclick="this.parentNode.classList.toggle('active'); return false;">Products <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="wireless.html">Wireless Zigbee</a></li>
+                        <li><a href="wired.html">Wired DALI</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link" onclick="this.parentNode.classList.toggle('active'); return false;">Resources <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="technologies.html">Technologies</a></li>
+                        <li><a href="applications.html">Applications</a></li>
+
+                    </ul>
+                </li>
+                <li><a href="contact.html" class="nav-link active btn-header">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Contact Rivokontrol</h1>
+            <p class="page-subtitle">Get in touch with our engineering and sales teams for inquiries, technical support, and partnership opportunities.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid-2" style="margin-bottom: 5rem;">
+                <div>
+                    <h3 style="font-size: 2rem; margin-bottom: 1.5rem;">We're Here to Help</h3>
+                    <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8; margin-bottom: 3rem;">Whether you are designing a complex DALI network for a new commercial high-rise, or you need support configuring a Zigbee wireless mesh, our technical experts are ready to assist you. Reach out through the channels below or fill out the direct inquiry form.</p>
+                    
+                    <div class="card" style="padding: 2.5rem; margin-bottom: 2rem; border-left: 4px solid var(--accent-primary);">
+                        <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                            <div style="font-size: 1.75rem; color: var(--accent-primary); flex-shrink: 0; padding-top: 0.25rem;">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Email Us</h4>
+                                <p style="color: var(--text-secondary); margin-bottom: 0.5rem;">For general inquiries, sales, and order status.</p>
+                                <a href="mailto:info@rivokontrol.com" style="color: var(--accent-primary); font-weight: 500;">info@rivokontrol.com</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card" style="padding: 2.5rem; margin-bottom: 2rem; border-left: 4px solid var(--accent-primary);">
+                        <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                            <div style="font-size: 1.75rem; color: var(--accent-primary); flex-shrink: 0; padding-top: 0.25rem;">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Call Us</h4>
+                                <p style="color: var(--text-secondary); margin-bottom: 0.5rem;">Available Mon-Fri, 9:00 AM to 6:00 PM (IST).</p>
+                                <a href="tel:+919840582345" style="color: var(--accent-primary); font-weight: 500;">+91 9840582345</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card" style="padding: 2.5rem; border-left: 4px solid var(--accent-primary);">
+                        <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                            <div style="font-size: 1.75rem; color: var(--accent-primary); flex-shrink: 0; padding-top: 0.25rem;">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Global Headquarters</h4>
+                                <p style="color: var(--text-secondary); margin-bottom: 0.5rem;">Visit our main portal for global news and updates.</p>
+                                <a href="http://www.rivokontrol.com" target="_blank" style="color: var(--accent-primary); font-weight: 500;">www.rivokontrol.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card" style="padding: 3rem; background: var(--bg-main);">
+                    <h3 style="font-size: 1.75rem; margin-bottom: 2rem;">Send a Direct Message</h3>
+                    <form class="contact-form">
+                        <div class="grid-2" style="gap: 1.5rem; margin-bottom: 1.5rem;">
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" id="name" class="form-control" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="company" class="form-label">Company Name</label>
+                                <input type="text" id="company" class="form-control" placeholder="Lighting Corp Ltd.">
+                            </div>
+                        </div>
+                        
+                        <div class="grid-2" style="gap: 1.5rem; margin-bottom: 1.5rem;">
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" class="form-control" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" class="form-control" placeholder="+1 234 567 8900">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="product" class="form-label">Primary Interest</label>
+                            <select id="product" class="form-control">
+                                <option value="wireless">Wireless Zigbee LED Drivers</option>
+                                <option value="wired">Wired DALI DT8 LED Drivers</option>
+                                <option value="general">General Partnership Inquiry</option>
+                                <option value="support">Technical Support & Troubleshooting</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Your Message</label>
+                            <textarea id="message" class="form-control" required placeholder="Tell us about your project requirements..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full" style="margin-top: 1rem; padding: 1.25rem;">Send Inquiry Now</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div style="max-width: 900px; margin: 0 auto; padding-top: 4rem; border-top: 1px solid var(--border-color);">
+                <h3 style="font-size: 2.25rem; margin-bottom: 2.5rem; text-align: center;">Frequently Asked Questions</h3>
+                
+                <div class="card" style="padding: 2rem; margin-bottom: 1.5rem; border: none; background: var(--bg-secondary);">
+                    <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;"><i class="fas fa-question-circle" style="color: var(--accent-primary); margin-right: 10px;"></i> Do you provide customized firmware for specific DALI commands?</h4>
+                    <p style="color: var(--text-secondary); margin-left: 28px;">Yes, our engineering team can work with luminaire manufacturers to develop customized firmware tailored to specific project requirements, provided the minimum order quantities are met.</p>
+                </div>
+
+                <div class="card" style="padding: 2rem; margin-bottom: 1.5rem; border: none; background: var(--bg-secondary);">
+                    <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;"><i class="fas fa-question-circle" style="color: var(--accent-primary); margin-right: 10px;"></i> What is the warranty period for Rivokontrol LED drivers?</h4>
+                    <p style="color: var(--text-secondary); margin-left: 28px;">We stand behind the quality of our products. Most of our professional-grade drivers come with a standard 5-year warranty, covering manufacturing defects under normal operating conditions.</p>
+                </div>
+
+                <div class="card" style="padding: 2rem; border: none; background: var(--bg-secondary);">
+                    <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;"><i class="fas fa-question-circle" style="color: var(--accent-primary); margin-right: 10px;"></i> Can your Zigbee drivers connect directly to Philips Hue?</h4>
+                    <p style="color: var(--text-secondary); margin-left: 28px;">While our Zigbee 3.0 drivers adhere to the standard ZLL protocol, we officially support and guarantee integration with Tuya Smart Life and standard Zigbee 3.0 gateways. Compatibility with third-party proprietary hubs may vary.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="grid-4" style="gap: 4rem;">
+                <div style="grid-column: span 2;">
+                    <a href="index.html" class="footer-logo"><img src="2.png" alt="Rivokontrol"></a>
+                    <p class="footer-about" style="max-width: 400px; margin-top: 1rem;">Rivokontrol delivers advanced LED driver solutions designed for intelligent lighting systems with reliable performance, energy efficiency, and smart control integration.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Products</h4>
+                    <div class="footer-links">
+                        <a href="wireless.html" class="footer-link">Wireless Drivers</a>
+                        <a href="wired.html" class="footer-link">Wired Drivers</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Company</h4>
+                    <div class="footer-links">
+                        <a href="about.html" class="footer-link">About Us</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Rivokontrol. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

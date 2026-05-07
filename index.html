@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rivokontrol | Advanced Wired & Wireless LED Driver Solutions</title>
+    <meta name="description" content="Rivokontrol provides advanced wired and wireless LED driver solutions for smart lighting systems.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="2.png">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="2.png" alt="Rivokontrol Logo">
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link" onclick="this.parentNode.classList.toggle('active'); return false;">Products <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="wireless.html">Wireless Zigbee</a></li>
+                        <li><a href="wired.html">Wired DALI</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link" onclick="this.parentNode.classList.toggle('active'); return false;">Resources <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="technologies.html">Technologies</a></li>
+                        <li><a href="applications.html">Applications</a></li>
+
+                    </ul>
+                </li>
+                <li><a href="contact.html" class="nav-link btn-header">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Advanced Wired & Wireless LED Drivers</h1>
+                <p class="hero-subtitle">High-performance LED drivers engineered for modern smart lighting systems, delivering reliable dimming, intelligent lighting control, and unparalleled energy efficiency for commercial and residential applications.</p>
+                <div class="hero-buttons">
+                    <a href="wireless.html" class="btn btn-primary">Explore Wireless</a>
+                    <a href="wired.html" class="btn btn-outline" style="color: white !important;">Explore Wired</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Why Choose Us -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Rivokontrol</h2>
+                <p class="section-subtitle">We engineer our drivers with the highest quality components to ensure maximum reliability, deep dimming capabilities, and seamless integration with any modern smart ecosystem.</p>
+            </div>
+            
+            <div class="grid-4">
+                <div class="card app-card">
+                    <i class="fas fa-microchip app-icon"></i>
+                    <h3 class="app-title">Advanced Electronics</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">Utilizing the latest semiconductor technology for high power factors, minimal energy loss, and ultra-low flicker index ensuring visual comfort.</p>
+                </div>
+                
+                <div class="card app-card">
+                    <i class="fas fa-project-diagram app-icon"></i>
+                    <h3 class="app-title">Seamless Integration</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">Natively compatible with Zigbee 3.0, Tuya Smart Life, and DALI DT8 protocols, allowing for instant discovery and stable network connections.</p>
+                </div>
+                
+                <div class="card app-card">
+                    <i class="fas fa-shield-alt app-icon"></i>
+                    <h3 class="app-title">Reliability Assured</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">Built-in surge protection, over-voltage protection, and thermal management ensure longevity even in demanding commercial environments.</p>
+                </div>
+                
+                <div class="card app-card">
+                    <i class="fas fa-leaf app-icon"></i>
+                    <h3 class="app-title">Eco-Friendly</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">Designed to meet strict global energy efficiency standards, reducing operational costs and lowering the carbon footprint of your lighting installations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Banner -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="grid-2" style="align-items: center;">
+                <div>
+                    <h2 class="section-title" style="margin-bottom: 1.5rem;">Two specialized product lines. Infinite possibilities.</h2>
+                    <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 2rem;">Whether you are retrofitting a residential space with wireless smart controls or designing a massive commercial architecture requiring robust wired DALI networks, Rivokontrol has the perfect driver for your needs.</p>
+                    <ul class="feature-list" style="margin-bottom: 2rem;">
+                        <li><i class="fas fa-check"></i> Constant Current (CC) options for downlights and panels</li>
+                        <li><i class="fas fa-check"></i> Constant Voltage (CV) options for LED strips and linear lighting</li>
+                        <li><i class="fas fa-check"></i> Tunable White and RGBW support built-in</li>
+                    </ul>
+                </div>
+                <div class="grid-2" style="gap: 2rem;">
+                    <a href="wireless.html" class="card" style="padding: 2.5rem; text-align: center; border: 2px solid transparent; transition: all 0.3s;">
+                        <i class="fas fa-wifi" style="font-size: 3rem; color: var(--accent-primary); margin-bottom: 1.5rem;"></i>
+                        <h3 style="font-size: 1.4rem;">Wireless Zigbee</h3>
+                    </a>
+                    <a href="wired.html" class="card" style="padding: 2.5rem; text-align: center; border: 2px solid transparent; transition: all 0.3s;">
+                        <i class="fas fa-network-wired" style="font-size: 3rem; color: var(--accent-primary); margin-bottom: 1.5rem;"></i>
+                        <h3 style="font-size: 1.4rem;">Wired DALI DT8</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid-4" style="gap: 4rem;">
+                <div style="grid-column: span 2;">
+                    <a href="index.html" class="footer-logo">
+                        <img src="2.png" alt="Rivokontrol">
+                    </a>
+                    <p class="footer-about" style="max-width: 400px; margin-top: 1rem;">Rivokontrol delivers advanced LED driver solutions designed for intelligent lighting systems with reliable performance, energy efficiency, and smart control integration.</p>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Products</h4>
+                    <div class="footer-links">
+                        <a href="wireless.html" class="footer-link">Wireless Drivers</a>
+                        <a href="wired.html" class="footer-link">Wired Drivers</a>
+                        <a href="technologies.html" class="footer-link">Technologies</a>
+                        <a href="applications.html" class="footer-link">Applications</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Company</h4>
+                    <div class="footer-links">
+                        <a href="about.html" class="footer-link">About Us</a>
+
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 Rivokontrol. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

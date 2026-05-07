@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireless Zigbee LED Drivers | Rivokontrol</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="2.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo"><img src="2.png" alt="Rivokontrol"></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link active" onclick="this.parentNode.classList.toggle('active'); return false;">Products <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="wireless.html" class="active">Wireless Zigbee</a></li>
+                        <li><a href="wired.html">Wired DALI</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link" onclick="this.parentNode.classList.toggle('active'); return false;">Resources <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="technologies.html">Technologies</a></li>
+                        <li><a href="applications.html">Applications</a></li>
+
+                    </ul>
+                </li>
+                <li><a href="contact.html" class="nav-link btn-header">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Wireless Zigbee LED Drivers</h1>
+            <p class="page-subtitle">Engineered for seamless smart lighting integration with stable wireless connectivity, deep dimming, and advanced lighting control capabilities.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid-2" style="align-items: center; margin-bottom: 5rem;">
+                <div>
+                    <h2 class="section-title" style="font-size: 2.25rem; margin-bottom: 1.5rem;">The Power of Wireless Control</h2>
+                    <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">Our Wireless Zigbee LED Drivers eliminate the need for complex control wiring, making them the perfect solution for retrofits, smart homes, and dynamic commercial spaces. Built on the robust Zigbee 3.0 protocol, these drivers form a self-healing mesh network that ensures commands reach every luminaire instantly and reliably.</p>
+                    <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8;">With native support for Tuya Smart App and Smart Life App ecosystems, end-users can effortlessly manage dimming, color temperature scheduling, scene creation, and remote access via their smartphones or voice assistants like Amazon Alexa and Google Assistant.</p>
+                </div>
+                <div class="grid-2" style="gap: 1.5rem;">
+                    <div class="card" style="padding: 2rem; text-align: center;">
+                        <i class="fas fa-signal" style="font-size: 2.5rem; color: var(--accent-primary); margin-bottom: 1rem;"></i>
+                        <h4 style="margin-bottom: 0.5rem;">Mesh Networking</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-secondary);">Extended range and reliability through Zigbee routing.</p>
+                    </div>
+                    <div class="card" style="padding: 2rem; text-align: center;">
+                        <i class="fas fa-mobile-alt" style="font-size: 2.5rem; color: var(--accent-primary); margin-bottom: 1rem;"></i>
+                        <h4 style="margin-bottom: 0.5rem;">App Control</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-secondary);">Native Tuya Smart and Smart Life integration.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-bottom: 3rem; padding-top: 3rem; border-top: 1px solid var(--border-color);">
+                <h2 class="section-title" style="font-size: 2.5rem;">Our Wireless Product Line</h2>
+                <p class="section-subtitle">Select the right driver capacity and form factor for your luminaires.</p>
+            </div>
+
+            <!-- Dynamic Products Container -->
+            <div id="products-container" class="grid-4">
+                <!-- Populated by script.js -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="grid-4" style="gap: 4rem;">
+                <div style="grid-column: span 2;">
+                    <a href="index.html" class="footer-logo"><img src="2.png" alt="Rivokontrol"></a>
+                    <p class="footer-about" style="max-width: 400px; margin-top: 1rem;">Rivokontrol delivers advanced LED driver solutions designed for intelligent lighting systems with reliable performance, energy efficiency, and smart control integration.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Products</h4>
+                    <div class="footer-links">
+                        <a href="wireless.html" class="footer-link">Wireless Drivers</a>
+                        <a href="wired.html" class="footer-link">Wired Drivers</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Company</h4>
+                    <div class="footer-links">
+                        <a href="about.html" class="footer-link">About Us</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Rivokontrol. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
